@@ -1,7 +1,5 @@
 <div align="center">
 
-# MANIAT1K
-
 **AUTOMATIZACIÓN · IA APLICADA · OPEN SOURCE**
 
 `DevOps / Data Engineering / Linux / Uruguay`
